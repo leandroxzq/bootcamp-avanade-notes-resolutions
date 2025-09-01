@@ -1,0 +1,28 @@
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\bin\Debug\net9.0\Introdução.exe
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\bin\Debug\net9.0\Introdução.deps.json
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\bin\Debug\net9.0\Introdução.runtimeconfig.json
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\bin\Debug\net9.0\Introdução.dll
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\bin\Debug\net9.0\Introdução.pdb
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.AssemblyInfoInputs.cache
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.AssemblyInfo.cs
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.csproj.CoreCompileInputs.cache
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.dll
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\refint\Introdução.dll
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.pdb
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\Introdução.genruntimeconfig.cache
+C:\Users\leand\Desktop\Bootcamp Avanade\Introdução\obj\Debug\net9.0\ref\Introdução.dll
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\bin\Debug\net9.0\Introdução.exe
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\bin\Debug\net9.0\Introdução.deps.json
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\bin\Debug\net9.0\Introdução.runtimeconfig.json
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\bin\Debug\net9.0\Introdução.dll
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\bin\Debug\net9.0\Introdução.pdb
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.AssemblyInfoInputs.cache
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.AssemblyInfo.cs
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.csproj.CoreCompileInputs.cache
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.dll
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\refint\Introdução.dll
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.pdb
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\Introdução.genruntimeconfig.cache
+C:\Users\leand\Desktop\BootcampAvanade\Introdução\obj\Debug\net9.0\ref\Introdução.dll

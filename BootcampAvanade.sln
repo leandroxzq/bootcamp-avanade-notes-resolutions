@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Introdução", "Introdução\Introdução.csproj", "{63B3A37A-5CCB-2861-4364-E7CF837F625D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "trilha-net-fundamentos-desafio", "trilha-net-fundamentos-desafio", "{97407908-7A49-F9F5-F71F-8D2A154D82D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesafioFundamentos", "trilha-net-fundamentos-desafio\DesafioFundamentos\DesafioFundamentos.csproj", "{EF10C88B-E421-9DD2-BC45-BF2E372B99DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63B3A37A-5CCB-2861-4364-E7CF837F625D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63B3A37A-5CCB-2861-4364-E7CF837F625D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63B3A37A-5CCB-2861-4364-E7CF837F625D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63B3A37A-5CCB-2861-4364-E7CF837F625D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF10C88B-E421-9DD2-BC45-BF2E372B99DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF10C88B-E421-9DD2-BC45-BF2E372B99DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF10C88B-E421-9DD2-BC45-BF2E372B99DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF10C88B-E421-9DD2-BC45-BF2E372B99DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EF10C88B-E421-9DD2-BC45-BF2E372B99DC} = {97407908-7A49-F9F5-F71F-8D2A154D82D9}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C31D3836-44DD-414B-92C3-A99E4D6C7375}
+	EndGlobalSection
+EndGlobal
